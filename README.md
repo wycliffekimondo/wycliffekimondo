@@ -287,28 +287,6 @@ Services include:
 
 ---
 
-# 🏅 GitHub Highlights
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wycliffekimondo024-sketch&theme=tokyonight" width="100%" />
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wycliffekimondo024-sketch&theme=tokyonight" width="49%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wycliffekimondo024-sketch&theme=tokyonight" width="49%" />
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wycliffekimondo024-sketch&theme=tokyonight" width="49%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wycliffekimondo024-sketch&theme=tokyonight&utcOffset=3" width="49%" />
-
-</div>
-
----
-
 
 # 📺 Content & Community
 
