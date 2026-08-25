@@ -14,10 +14,10 @@ unleash the tech beast in you 🐐
 
 Building intelligent AI systems, autonomous workflows, modern SaaS platforms, and cinematic web experiences.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=wycliffekimondo024-sketch&label=Profile%20Views&color=8B5E3C&style=for-the-badge)](https://github.com/wycliffekimondo024-sketch)
-[![Followers](https://img.shields.io/github/followers/wycliffekimondo024-sketchlogo=github&style=for-the-badge&color=black)](https://github.com/wycliffekimondo024-sketch?tab=followers)
-[![Stars](https://img.shields.io/github/stars/wycliffekimondo024-sketch?affiliations=OWNER&style=for-the-badge&color=gold)](https://github.com/wycliffekimondo024-sketch)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/wycliffekimondo024-sketch)
+[![Profile Views](https://komarev.com/ghpvc/?username=wycliffekimondo&label=Profile%20Views&color=8B5E3C&style=for-the-badge)](https://github.com/wycliffekimondo024-sketch)
+[![Followers](https://img.shields.io/github/followers/wycliffekimondo=github&style=for-the-badge&color=black)](https://github.com/wycliffekimondo024-sketch?tab=followers)
+[![Stars](https://img.shields.io/github/stars/wycliffekimondo?affiliations=OWNER&style=for-the-badge&color=gold)](https://github.com/wycliffekimondo024-sketch)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/wycliffekimondo)
 
 </div>
 
@@ -97,7 +97,7 @@ I design and build:
 <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
-<a href="https://github.com/wycliffekimondo024-sketch">
+<a href="https://github.com/wycliffekimondo">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
@@ -108,7 +108,7 @@ I design and build:
 
 ## 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=wycliffekimondo024-sketch&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=wycliffekimondo&theme=tokyo-night"/>
 
 </div>
 
@@ -120,15 +120,15 @@ I design and build:
 
 ## Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,mysql,postgresql," />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,mysql,postgresql,mongodb" />
 
 ## Backend
 
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask,django,npm" />
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask,django,npm,linux,express" />
 
 ## AI & Machine Learning
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" /> 
+<img src="https://skillicons.dev/icons?i=pytorch" /> 
 
 ----
 
@@ -204,7 +204,7 @@ I design and build:
 
 ### Tech Stack
 
-`Python` • `n8n` • `Claude` • `javascript` • `REST APIs`•`html`•`css`•`django,flusk`
+`Python` • `Claude` • `javascript` • `REST APIs`•`html`•`css`•`django,flusk` `express`
 
 ---
 
@@ -219,15 +219,6 @@ I build:
 - Portfolio websites
 - Automation portals
 
-Technologies:
-
-- React
-- Next.js
-- Three.js
-- TailwindCSS
-- Framer Motion
-
----
 
 ## 🤖 AI Automation
 
@@ -268,7 +259,7 @@ Services include:
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=wycliffekimondo024-sketch&theme=tokyonight&no-frame=true&row=2&column=4"/>
+<img src="https://github-profile-trophy.vercel.app/?username=wycliffekimondo&theme=tokyonight&no-frame=true&row=2&column=4"/>
 
 </div>
 
@@ -338,7 +329,7 @@ If you enjoy my projects, consider:
 
 <div align="center">
 
-<a href="https://github.com/wycliffekimondo024-sketch">
+<a href="https://github.com/wycliffekimondo">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
@@ -358,7 +349,7 @@ If you enjoy my projects, consider:
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=wycliffekimondo024-sketch&style=for-the-badge&color=blueviolet"/>
+<img src="https://komarev.com/ghpvc/?username=wycliffekimondo&style=for-the-badge&color=blueviolet"/>
 
 </div>
 
