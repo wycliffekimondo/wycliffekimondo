@@ -15,7 +15,7 @@ unleash the tech beast in you 🐐
 Building intelligent AI systems, autonomous workflows, modern SaaS platforms, and cinematic web experiences.
 
 [![Profile Views](https://komarev.com/ghpvc/?username=wycliffekimondo&label=Profile%20Views&color=8B5E3C&style=for-the-badge)](https://github.com/wycliffekimondo024-sketch)
-[![Followers](https://img.shields.io/github/followers/wycliffekimondo=github&style=for-the-badge&color=black)](https://github.com/wycliffekimondo024-sketch?tab=followers)
+[![Followers](https://img.shields.io/github/followers/wycliffekimondo=github&style=for-the-badge&color=black)](https://github.com/wycliffekimondo?tab=followers)
 [![Stars](https://img.shields.io/github/stars/wycliffekimondo?affiliations=OWNER&style=for-the-badge&color=gold)](https://github.com/wycliffekimondo024-sketch)
 [![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/wycliffekimondo)
 
