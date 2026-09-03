@@ -250,22 +250,6 @@ Services include:
 
 ---
 
-
-
-
----
-
-# 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=wycliffekimondo&theme=tokyonight&no-frame=true&row=2&column=4"/>
-
-</div>
-
----
-
-
 <!--END_SECTION:waka-->
 
 
