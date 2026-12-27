@@ -10,13 +10,13 @@ unleash the tech beast in you 🐐
 <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=28&duration=3500&pause=1000&color=C68B3C&center=true&vCenter=true&width=900&lines=Founder+of+GhostCost+AI;AI+Automation+Engineer;Full-Stack+Developer;Agentic+AI+Builder;Building+Autonomous+Systems;Creating+Premium+3D+Web+Experiences" alt="Typing SVG"/>
  
  ---
-### 🚀 Founder • AI Automation Engineer • software Developer
+### 🚀 Founder • AI Automation Engineer • Software Developer
 
 Building intelligent AI systems, autonomous workflows, modern SaaS platforms, and cinematic web experiences.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=wycliffekimondo&label=Profile%20Views&color=8B5E3C&style=for-the-badge)](https://github.com/wycliffekimondo024-sketch)
-[![Followers](https://img.shields.io/github/followers/wycliffekimondo=github&style=for-the-badge&color=black)](https://github.com/wycliffekimondo?tab=followers)
-[![Stars](https://img.shields.io/github/stars/wycliffekimondo?affiliations=OWNER&style=for-the-badge&color=gold)](https://github.com/wycliffekimondo024-sketch)
+[![Profile Views](https://komarev.com/ghpvc/?username=wycliffekimondo&label=Profile%20Views&color=8B5E3C&style=for-the-badge)](https://github.com/wycliffekimondo)
+[![Followers](https://img.shields.io/github/followers/wycliffekimondo?style=for-the-badge&color=black)](https://github.com/wycliffekimondo?tab=followers)
+[![Stars](https://img.shields.io/github/stars/wycliffekimondo?affiliations=OWNER&style=for-the-badge&color=gold)](https://github.com/wycliffekimondo)
 [![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/wycliffekimondo)
 
 </div>
@@ -28,15 +28,15 @@ Building intelligent AI systems, autonomous workflows, modern SaaS platforms, an
 Name: Wycliffe Kimondo
 
 Role:
-  - software developer 
-  - agentic driven coding 
-  - frontend and partly backend ( still advancing skill in back end)
+  - Software developer
+  - Agentic-driven coding
+  - Frontend and partly backend (still advancing skills in backend)
 
 Specialization:
-  - AI Agent orchestration 
-  - Workflow building  
-  - software architecturial building 
-  - Agentic AI (as asistance in work)
+  - AI Agent orchestration
+  - Workflow building
+  - Software architecture
+  - Agentic AI (assistance in workflows)
   - LLM Orchestration
   - 3D Frontend Experiences
 
@@ -110,8 +110,6 @@ I design and build:
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=wycliffekimondo&theme=tokyo-night"/>
 
-</div>
-
 ---
 
 # 🛠️ Technology Stack
@@ -128,7 +126,9 @@ I design and build:
 
 ## AI & Machine Learning
 
-<img src="https://skillicons.dev/icons?i=pytorch" /> 
+<img src="https://skillicons.dev/icons?i=pytorch" />
+
+</div>
 
 ----
 
@@ -204,7 +204,7 @@ I design and build:
 
 ### Tech Stack
 
-`Python` • `Claude` • `javascript` • `REST APIs`•`html`•`css`•`django,flusk` `express`
+`Python` • `Claude` • `JavaScript` • `REST APIs` • `HTML` • `CSS` • `Django` • `Flask` • `Express`
 
 ---
 
@@ -245,14 +245,10 @@ Services include:
 | Claude Essentials | ✅ |
 | Prompt Engineering | ✅ |
 | AI Workflow Design | ✅ |
-|Mindeluster(python) | ✅ |
+| MindLuster (Python) | ✅ |
 </div>
 
 ---
-
-<!--END_SECTION:waka-->
-
-
 
 <div align="center">
 
@@ -361,4 +357,3 @@ If you enjoy my projects, consider:
 >  *"Great software isn't built by writing more code—it's built by designing better systems with ensured security."*
 
 ---
-,,,
